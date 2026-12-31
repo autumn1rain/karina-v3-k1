@@ -105,7 +105,7 @@ endif
 endif
 
 GIT_HASH     := $(shell git rev-parse --short HEAD)
-CURRENT_DATE := $(shell powershell -Command "(Get-Date).ToString('dd\.MM')")
+CURRENT_DATE ?= $(shell powershell -Command "(Get-Date).ToString('dd\.MM')")
 
 # ============================================================================
 # Sources (порядок объектов = порядок линковки)
